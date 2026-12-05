@@ -1,0 +1,11 @@
+{
+  "title": "BALISONG: Facility Files",
+  "description": "Report building defects by capturing a clip, then track AI-assisted assessments, repair recommendations, and facility maintenance reports in one place.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
